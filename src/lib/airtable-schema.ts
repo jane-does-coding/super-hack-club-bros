@@ -4,7 +4,7 @@
  * nothing else in the app needs to change.
  */
 
-export const SUBMISSIONS_TABLE = "Submissions";
+export const SUBMISSIONS_TABLE = "tbldMvIKcZdvKxuCx"; // "YSWS Project Submission"
 export const APPROVED_TABLE = "Approved";
 
 export const SUBMISSION_STATUS = {
@@ -20,27 +20,27 @@ export type SubmissionStatus =
 export const PROJECT_FIELDS = {
 	name: "Project Name",
 	description: "Description",
-	repoUrl: "Code link",
-	demoUrl: "Play link",
-	imageUrls: "Image",
+	repoUrl: "Code URL",
+	demoUrl: "Playable URL",
+	imageUrls: "Screenshot",
 	submitterId: "Submitter ID",
-	submitterName: "Submitter Name",
-	submitterEmail: "Submitter Email",
-	submitterSlackId: "Submitter Slack ID",
-	firstName: "First name",
-	lastName: "Last name",
-	githubProfile: "Github profile",
-	hoursSpent: "Hours override",
+	submitterName: "Submitter name",
+	submitterEmail: "Email",
+	submitterSlackId: "Submitter slack ID",
+	firstName: "First Name",
+	lastName: "Last Name",
+	githubProfile: "GitHub Username",
+	hoursSpent: "Optional - Override Hours Spent",
 	email: "Email",
-	addressLine1: "Address line 1",
-	addressCity: "Address city",
-	addressState: "Address state",
-	addressZip: "Address zip",
-	addressCountry: "Address country",
+	addressLine1: "Address (Line 1)",
+	addressCity: "City",
+	addressState: "State / Province",
+	addressZip: "ZIP / Postal Code",
+	addressCountry: "Country",
 } as const;
 
 /** Extra fields that only exist on the Submissions table. */
 export const SUBMISSION_ONLY_FIELDS = {
-	status: "Status",
+	/* 	status: "Status", */
 	movedToApproved: "Moved To Approved",
 } as const;

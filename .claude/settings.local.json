@@ -12,7 +12,9 @@
       "Bash(curl -s -D - -o /dev/null http://localhost:3000/submit)",
       "Bash(curl -s -D - -o /dev/null http://localhost:3000/admin)",
       "Bash(lsof -ti:3000)",
-      "Bash(xargs kill -9)"
+      "Bash(xargs kill -9)",
+      "Bash(curl -s http://localhost:3000/submit -o /dev/null -w \"%{http_code}\\\\n\")",
+      "Bash(node -e ' *)"
     ]
   }
 }
