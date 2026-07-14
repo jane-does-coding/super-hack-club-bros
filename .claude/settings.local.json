@@ -1,7 +1,18 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npx --yes create-next-app@latest . --typescript --tailwind --app --eslint --src-dir --import-alias \"@/*\" --use-npm --no-git)"
+      "Bash(npx --yes create-next-app@latest . --typescript --tailwind --app --eslint --src-dir --import-alias \"@/*\" --use-npm --no-git)",
+      "Bash(npm install *)",
+      "Bash(mkdir -p src/lib src/app/api/auth/login src/app/api/auth/callback src/app/api/auth/logout src/app/api/auth/me src/app/api/projects/submit \"src/app/api/admin/projects/[id]/approve\" \"src/app/api/admin/projects/[id]/reject\" src/app/api/admin/projects src/app/submit src/app/admin src/components)",
+      "Bash(npx tsc *)",
+      "Bash(npx next *)",
+      "Bash(npm run *)",
+      "Bash(mkdir -p /Users/yevheniiasimaka/Desktop/super-hack-club-bros/.claude)",
+      "Bash(curl -s -D - -o /dev/null http://localhost:3000/api/auth/login)",
+      "Bash(curl -s -D - -o /dev/null http://localhost:3000/submit)",
+      "Bash(curl -s -D - -o /dev/null http://localhost:3000/admin)",
+      "Bash(lsof -ti:3000)",
+      "Bash(xargs kill -9)"
     ]
   }
 }
